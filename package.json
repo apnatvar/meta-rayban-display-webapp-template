@@ -1,0 +1,23 @@
+{
+  "name": "meta-glasses-webapp-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Empty starter template for Meta Ray-Ban Display glasses web apps.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node scripts/check-template.js",
+    "qr": "node scripts/make-qr-link.js"
+  },
+  "keywords": [
+    "meta-wearables",
+    "ray-ban-display",
+    "webapp",
+    "600x600",
+    "d-pad"
+  ],
+  "license": "BSD-3-Clause",
+  "engines": {
+    "node": ">=18"
+  }
+}

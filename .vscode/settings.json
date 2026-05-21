@@ -1,0 +1,14 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "vscode.html-language-features",
+  "files.associations": {
+    "*.webmanifest": "json"
+  },
+  "html.format.wrapLineLength": 100,
+  "css.validate": true,
+  "javascript.validate.enable": true,
+  "search.exclude": {
+    ".agents": false,
+    "plugins": false
+  }
+}

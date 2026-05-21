@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=600, height=600, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#000000">
+  <title>Meta Glasses Web App</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app" aria-live="polite">
+    <section id="home" class="screen" data-screen-title="Home">
+      <header class="header">
+        <p class="eyebrow">Template</p>
+        <h1>Meta Glasses App</h1>
+        <p id="status" class="meta">Ready</p>
+      </header>
+
+      <div class="content">
+        <article class="panel">
+          <h2>Blank starter</h2>
+          <p>
+            Replace this surface with one focused task. Keep every action reachable with the
+            D-pad, Enter, and Back/Escape.
+          </p>
+        </article>
+      </div>
+
+      <nav class="nav-bar" aria-label="Primary actions">
+        <button class="nav-item focusable primary" data-action="primary">Start</button>
+        <button class="nav-item focusable" data-action="about">Info</button>
+      </nav>
+    </section>
+
+    <section id="about" class="screen hidden" data-screen-title="Info">
+      <header class="header row">
+        <button class="back-btn focusable" data-action="back" aria-label="Back">&#8592;</button>
+        <h1>Info</h1>
+      </header>
+
+      <div class="content">
+        <article class="panel">
+          <h2>Display rules</h2>
+          <p>600 by 600 viewport. Black page background is transparent on the display.</p>
+          <p>Use visible dark gray surfaces, white text, and strong focus states.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
